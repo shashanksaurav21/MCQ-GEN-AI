@@ -1,0 +1,8 @@
+setup.py
+mcq_gen_ai.egg-info/PKG-INFO
+mcq_gen_ai.egg-info/SOURCES.txt
+mcq_gen_ai.egg-info/dependency_links.txt
+mcq_gen_ai.egg-info/requires.txt
+mcq_gen_ai.egg-info/top_level.txt
+src/__init__.py
+src/mcqgenerator/__init__.py
