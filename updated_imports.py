@@ -4,3 +4,6 @@
     from langchain_classic.chains import SequentialChain
     from langchain_community.callbacks import get_openai_callback
     import PyPDF2
+
+
+python -m streamlit run StreamlitAPP.py

@@ -5,9 +5,13 @@ Summary: A tool to generate multiple-choice questions using AI.
 Author: Shashank
 Requires-Dist: openai
 Requires-Dist: langchain
+Requires-Dist: langchain-openai
+Requires-Dist: langchain-community
+Requires-Dist: langchain-core
 Requires-Dist: streamlit
 Requires-Dist: python-dotenv
 Requires-Dist: PyPDF2
+Requires-Dist: pandas
 Dynamic: author
 Dynamic: requires-dist
 Dynamic: summary
